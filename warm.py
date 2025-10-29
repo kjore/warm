@@ -82,8 +82,8 @@ class PopupGenerator:
             color = warm_colors[self.count%warm_colors.__len__()]
             popup = Popup(msg, color)
             # 随机位置
-            x = random.randint(100, 1500)
-            y = random.randint(100, 1000)
+            x = random.randint(100, 2000)
+            y = random.randint(100, 1500)
             popup.move(x, y)
             popup.show()
             # 保持弹窗引用，防止被垃圾回收
